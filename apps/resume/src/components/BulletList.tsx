@@ -7,7 +7,7 @@ interface BulletListProps<T> {
 }
 
 export const BulletList = <T,>({ items, renderItem, keyExtractor }: BulletListProps<T>) => (
-  <ul>
+  <ul className="list-disc pl-5">
     {items.map((item, index) => (
       <li key={keyExtractor(item, index)}>{renderItem(item, index)}</li>
     ))}

@@ -12,12 +12,6 @@ dist
 dist-ssr
 *.local
 
-/output/**.pdf
-/resume-config.json
-/public/locales/**/*.json
-!/public/locales/**/*.example.json
-
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

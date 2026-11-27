@@ -4,52 +4,18 @@
   "description": "Translation keys for UI labels",
   "type": "object",
   "required": [
-    "contact.title",
-    "skills.title",
-    "languages.title",
-    "experience.title",
-    "education.title",
+    "skills",
     "summary",
     "hobbies",
-    "experience.current",
-    "education.current",
-    "personal",
-    "skills",
+    "contact",
     "languages",
     "experiences"
   ],
   "properties": {
-    "contact.title": {
-      "type": "string",
-      "description": "Label for the contact section"
-    },
-    "skills.title": {
-      "type": "string",
-      "description": "Label for the skills section"
-    },
-    "languages.title": {
-      "type": "string",
-      "description": "Label for the languages section"
-    },
-    "experience.title": {
-      "type": "string",
-      "description": "Label for the experience section"
-    },
-    "education.title": {
-      "type": "string",
-      "description": "Label for the education section"
-    },
-    "experience.current": {
-      "type": "string",
-      "description": "Text shown when employment is current (no end date)"
-    },
-    "education.current": {
-      "type": "string",
-      "description": "Text shown when education is still ongoing"
-    },
-    "personal": {
+    "contact": {
       "type": "object",
       "required": [
+        "label",
         "name",
         "title",
         "phone",
@@ -57,6 +23,10 @@
         "links"
       ],
       "properties": {
+        "label": {
+          "type": "string",
+          "description": "Label for the 'Contact' section in the UI"
+        },
         "name": {
           "type": "string",
           "description": "Your full name"
@@ -102,113 +72,219 @@
       "type": "object",
       "required": [
         "label",
-        "content"
+        "summary"
       ],
       "properties": {
         "label": {
           "type": "string",
-          "description": "The label for the 'Summary' header"
+          "description": "Label for the 'Summary' section in the UI"
         },
-        "content": {
+        "summary": {
           "type": "string",
           "description": "The content that goes under the 'Summary' header"
         }
       }
     },
     "hobbies": {
-      "type": "string",
-      "description": "Hobbies that you like to practice"
+      "type": "object",
+      "required": [
+        "label",
+        "hobbies"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "Label for the 'Hobbies' section in the UI"
+        },
+        "hobbies": {
+          "type": "string",
+          "description": "Hobbies that you like to practice"
+        }
+      }
     },
     "skills": {
-      "type": "array",
-      "description": "Skills and areas of expertise",
-      "items": {
-        "type": "object",
-        "required": [
-          "name",
-          "proficiency"
-        ],
-        "properties": {
-          "name": {
-            "type": "string",
-            "description": "Name of the skill or expertise (e.g., 'TypeScript', 'REST APIs')"
-          },
-          "proficiency": {
-            "type": "string",
-            "description": "Proficiency of the skill or expertise (e.g., '1 year professionally')"
+      "required": [
+        "label",
+        "skills"
+      ],
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "Label for the 'Skills' section in the UI"
+        },
+        "skills": {
+          "type": "array",
+          "description": "Skills and areas of expertise",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "proficiency"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Name of the skill or expertise (e.g., 'TypeScript', 'REST APIs')"
+              },
+              "proficiency": {
+                "type": "string",
+                "description": "Proficiency of the skill or expertise (e.g., '1 year professionally')"
+              }
+            }
           }
         }
       }
     },
     "languages": {
-      "type": "array",
-      "description": "Spoken languages",
-      "items": {
-        "type": "object",
-        "required": [
-          "name",
-          "proficiency"
-        ],
-        "properties": {
-          "name": {
-            "type": "string",
-            "description": "Language name (e.g. 'Dutch', 'English')"
-          },
-          "proficiency": {
-            "type": "string",
-            "description": "Proficiency of the language (e.g. 'Basic', 'Professional')"
+      "type": "object",
+      "required": [
+        "label",
+        "languages"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "Label for the 'Languages' section in the UI"
+        },
+        "languages": {
+          "type": "array",
+          "description": "List of languages that you speak with a qualitative description of your proficiency",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "proficiency"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Language name (e.g. 'Dutch', 'English')"
+              },
+              "proficiency": {
+                "type": "string",
+                "description": "Proficiency of the language (e.g. 'Basic', 'Professional')"
+              }
+            }
           }
         }
       }
     },
     "experiences": {
-      "type": "array",
-      "description": "Work experiences",
-      "items": {
-        "type": "object",
-        "required": [
-          "jobTitle",
-          "company",
-          "summary",
-          "startDate"
-        ],
-        "properties": {
-          "jobTitle": {
-            "type": "string",
-            "description": "Position title held during the work"
-          },
-          "company": {
-            "type": "string",
-            "description": "The name of the company where the position was held"
-          },
-          "summary": {
-            "type": "string",
-            "description": "Short summary of performed activities or responsibilities"
-          },
-          "achievements": {
-            "type": "array",
-            "description": "List of key achievements that were achieved at the position",
-            "items": {
-              "type": "object",
-              "properties": {
-                "summary": {
+      "type": "object",
+      "required": [
+        "label",
+        "labelCurrent",
+        "experiences"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "Label for the 'Experiences' section in the UI"
+        },
+        "labelCurrent": {
+          "type": "string",
+          "description": "Label how to display your current occupation's end date in the UI"
+        },
+        "experiences": {
+          "type": "array",
+          "description": "The work experiences that you've had",
+          "items": {
+            "type": "object",
+            "required": [
+              "jobTitle",
+              "company",
+              "summary",
+              "startDate"
+            ],
+            "properties": {
+              "jobTitle": {
+                "type": "string",
+                "description": "Position title held during the work"
+              },
+              "company": {
+                "type": "string",
+                "description": "The name of the company where the position was held"
+              },
+              "summary": {
+                "type": "string",
+                "description": "Short summary of performed activities or responsibilities"
+              },
+              "achievements": {
+                "type": "array",
+                "description": "List of key achievements that were achieved at the position",
+                "items": {
                   "type": "string",
-                  "description": "Short summary of key achievement"
-                },
-                "details": {
-                  "type": "string",
-                  "description": "Details of key achievement"
+                  "description": "A description of a key achievement that was achieved at the position"
                 }
+              },
+              "startDate": {
+                "type": "string",
+                "description": "Start date of the work positon"
+              },
+              "endDate": {
+                "type": "string",
+                "description": "End date of the position, optional. If not passed it is presumed this is the current position."
               }
             }
-          },
-          "startDate": {
-            "type": "string",
-            "description": "Start date of the work positon"
-          },
-          "endDate": {
-            "type": "string",
-            "description": "End date of the position, optional. If not passed it is presumed this is the current position."
+          }
+        }
+      }
+    },
+    "education": {
+      "type": "object",
+      "required": [
+        "label",
+        "labelCurrent",
+        "education"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "Label for the 'Education' section in the UI"
+        },
+        "labelCurrent": {
+          "type": "string",
+          "description": "Label how to display your current education's end date in the UI"
+        },
+        "education": {
+          "type": "array",
+          "description": "The educational experiences that you've had",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "type",
+              "institution",
+              "summary",
+              "startDate"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Position title held during the work"
+              },
+              "type": {
+                "type": "string",
+                "description": "The type of education, e.g. 'Bachelor', 'Master', 'PhD', 'Course', 'Bootcamp', etc."
+              },
+              "institution": {
+                "type": "string",
+                "description": "The name of the institution where the education was received"
+              },
+              "summary": {
+                "type": "string",
+                "description": "Short summary of attended courses or study"
+              },
+              "startDate": {
+                "type": "string",
+                "description": "Start date of the education"
+              },
+              "endDate": {
+                "type": "string",
+                "description": "End date of the education, optional. If not passed it is presumed this is the current education."
+              }
+            }
           }
         }
       }

@@ -1,5 +1,4 @@
 import { useRef, useState } from "react";
-import { createRoot } from "react-dom/client";
 import { useTranslation } from "react-i18next";
 import { useReactToPrint } from "react-to-print";
 import "./i18n";
@@ -41,9 +40,3 @@ export const App = () => {
     </div>
   );
 };
-
-const container = document.getElementById("root");
-if (container) {
-  const root = createRoot(container);
-  root.render(<App />);
-}

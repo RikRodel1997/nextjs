@@ -1,17 +1,20 @@
 import { useTranslation } from "react-i18next";
 
-export type Languages = {
-  name: string;
-  proficiency: string;
+type LanguagesTranslation = {
+  label: string;
+  languages: {
+    name: string;
+    proficiency: string;
+  }[];
 };
 
 export default function Languages() {
   const { t } = useTranslation();
-  const languages = t("languages", { returnObjects: true }) as Languages[];
+  const { label, languages } = t("languages", { returnObjects: true }) as LanguagesTranslation;
 
   return (
     <>
-      <h3 className="font-bold mt-2 mb-1">{t("languages.title")}</h3>
+      <h3 className="font-bold mt-2 mb-1">{label}</h3>
       <div className="grid grid-cols-[max-content_auto] gap-y-1">
         {languages.map(({ name, proficiency }) => (
           <div key={name} className="contents">

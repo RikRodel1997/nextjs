@@ -1,0 +1,124 @@
+{
+  "$schema": "../../../translation.schema.json",
+  "contact": {
+    "label": "Contact",
+    "name": "Rik Rödel",
+    "title": "Software Developer",
+    "email": "rikrodel1997@proton.me",
+    "phone": "+31 644218429",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/RikRodel1997"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rik-r%C3%B6del/"
+      }
+    ]
+  },
+  "summary": {
+    "label": "Summary",
+    "summary": "I'm a passionate software developer with a passion for distributed back-end systems and how they are linked together. I enjoy collaborative work with others where we can really sink our teeth into a business problem statement and try to solve it for the business with the highest quality code possible. Because of my testing background, whenever I develop software solutions, I envision how various levels of testing can guard the quality to code changes in the future. Generally, I find it important that code written today can exist in the future as well."
+  },
+  "hobbies": {
+    "label": "Hobbies",
+    "hobbies": "Programming, physical fitness, reading, video games, learning Japanese, walking outside, travelling (to Japan)"
+  },
+  "skills": {
+    "label": "Skills",
+    "skills": [
+      {
+        "name": "TypeScript",
+        "proficiency": "4 years professionally"
+      },
+      {
+        "name": "AWS (serverless)",
+        "proficiency": "3 years professionally"
+      },
+      {
+        "name": "Agentic Coding",
+        "proficiency": "< 1 year professionally"
+      },
+      {
+        "name": "Python",
+        "proficiency": "3 years not-professionally"
+      },
+      {
+        "name": "Rust",
+        "proficiency": "2 years not-professionally"
+      },
+      {
+        "name": "C#",
+        "proficiency": "< 1 year not professionally"
+      }
+    ]
+  },
+  "languages": {
+    "label": "Languages",
+    "languages": [
+      {
+        "name": "Nederlands",
+        "proficiency": "Native"
+      },
+      {
+        "name": "Engels",
+        "proficiency": "Professional"
+      },
+      {
+        "name": "Japanese",
+        "proficiency": "Basic"
+      }
+    ]
+  },
+  "experiences": {
+    "label": "Experiences",
+    "labelCurrent": "Current",
+    "experiences": [
+      {
+        "jobTitle": "Software Developer",
+        "company": "Brink's Solutions Netherlands B.V.",
+        "summary": "In my current role, I am responsible for developing and maintaining the software platform that powers our applications. This mainly consists of a customer facing portal, generic APIs for the integration platform and a data integration platform that connects to various external systems.",
+        "achievements": [
+          "Developed various generic REST APIs that our integration platform would use to connect to a shared database.",
+          "Developed various data integrations that connect to external systems using AWS serverless services and the AWS SDKs.",
+          "Developed various UI features for the customer facing portal using Next.js and TypeScript.",
+          "Supported migration of custom JavaScript monorepositories to standardized TypeScript Turborepo monorepositories. Focussing on various pipeline checks using automated code quality tools."
+        ],
+        "startDate": "April 2024"
+      },
+      {
+        "jobTitle": "Test Automation Engineer",
+        "company": "Brink's Solutions Netherlands B.V.",
+        "summary": "As test automation engineer, I was responsible for developing and maintaining test automation frameworks for testing front-end and software applications.",
+        "achievements": [
+          "Developed a test automation framework for testing a customer-facing portal using Cypress and Playwright.",
+          "Developed a test automation framework for testing REST APIs and data integrations using Vitest and AWS SDKs."
+        ],
+        "startDate": "March 2022",
+        "endDate": "April 2024"
+      },
+      {
+        "jobTitle": "Test Automation Engineer",
+        "company": "Sogeti Nederland B.V.",
+        "summary": "",
+        "startDate": "November 2021",
+        "endDate": "December 2024"
+      }
+    ]
+  },
+  "education": {
+    "label": "Education",
+    "labelCurrent": "Current",
+    "education": [
+      {
+        "name": "HZ University of Applied Sciences",
+        "type": "Bachelor of Science",
+        "institution": "HZ University of Applied Sciences",
+        "summary": "HBO-ICT",
+        "startDate": "September 2017",
+        "endDate": "July 2021"
+      }
+    ]
+  }
+}

@@ -1,7 +1,8 @@
 import { useLayoutEffect, useRef, useState } from "react";
-import { useTranslation } from "react-i18next";
 import Contact from "./components/Contact";
-import Experience, { type ExperienceProps } from "./components/Experience";
+import Education from "./components/Education";
+import Experiences from "./components/Experiences";
+import { Header } from "./components/Header";
 import Hobbies from "./components/Hobbies";
 import Languages from "./components/Languages";
 import Skills from "./components/Skills";
@@ -33,9 +34,6 @@ function usePageCount() {
 }
 
 export default function Resume() {
-  const { t } = useTranslation();
-  const experiences = t("experiences", { returnObjects: true }) as ExperienceProps[];
-
   const { sidebarRef, mainRef, pageCount } = usePageCount();
 
   return (
@@ -58,25 +56,11 @@ export default function Resume() {
         <Hobbies />
       </div>
 
-      <div ref={mainRef} className="flex w-[70%] flex-col p-[15px]">
-        <p className="text-base font-bold mb-1">{t("personal.name")}</p>
-        <p className="text-xs mb-1 text-[#444]">{t("personal.title")}</p>
+      <div ref={mainRef} className="flex flex-col p-[15px]">
+        <Header />
         <Summary />
-        <p className="text-base font-bold mt-2">{t("experience.title")}</p>
-        <hr />
-        {experiences.map(({ jobTitle, company, summary, achievements, startDate, endDate }) => (
-          <Experience
-            key={`${jobTitle}${company}`}
-            jobTitle={jobTitle}
-            company={company}
-            summary={summary}
-            achievements={achievements}
-            startDate={startDate}
-            endDate={endDate}
-          />
-        ))}
-
-        <h2 className="text-base font-bold mt-2">{t("education.title")}</h2>
+        <Experiences />
+        <Education />
         <hr />
       </div>
     </div>

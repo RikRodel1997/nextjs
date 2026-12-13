@@ -19,13 +19,14 @@ type LanguageSelectorProps = {
 export function LanguageSelector({ languages, value, onChange }: LanguageSelectorProps) {
   return (
     <Select
+      data-testid="language-selector"
       items={languages}
       value={value}
       onValueChange={(next) => {
         if (next) onChange(next);
       }}
     >
-      <SelectTrigger className="w-full max-w-48 bg-popover">
+      <SelectTrigger data-testid="language-selector" className="w-full max-w-48 bg-popover">
         <SelectValue />
       </SelectTrigger>
       <SelectContent>

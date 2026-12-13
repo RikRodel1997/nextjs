@@ -30,7 +30,9 @@ export const App = () => {
           value={lang}
           onChange={handleLanguageChange}
         />
-        <Button onClick={reactToPrintFn}>Print</Button>
+        <Button onClick={reactToPrintFn} data-testid="print-button">
+          Print
+        </Button>
       </div>
       <div className="preview-sheet">
         <div ref={contentRef}>

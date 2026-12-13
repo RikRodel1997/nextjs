@@ -10,13 +10,15 @@
     "start": "next start",
     "check": "biome check",
     "check:fix": "biome check --write",
-    "check:types": "tsc --noEmit"
+    "check:types": "tsc --noEmit",
+    "test:ui": "playwright test --ui",
+    "test:ui:headless": "playwright test"
   },
   "dependencies": {
     "@repo/ui": "workspace:*",
     "i18next": "^26.0.8",
     "i18next-http-backend": "^3.0.6",
-    "lucide": "^1.91.0",
+    "lucide-react": "^1.91.0",
     "next": "^16.4.6",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
@@ -25,14 +27,13 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.5",
+    "@biomejs/biome": "^2.6.10",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^24.12.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "globals": "^17.4.0",
     "postcss": "^8.5.33",
-    "typescript": "~6.0.2",
-    "vitest": "^4.1.4"
+    "typescript": "~6.0.2"
   }
 }

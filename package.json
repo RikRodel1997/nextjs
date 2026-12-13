@@ -7,13 +7,14 @@
     "dev": "turbo run dev",
     "lint": "biome lint --write",
     "format": "biome format --write",
-    "update": "yarn upgrade-interactive --latest",
+    "update": "ncu -u -i --deep",
+    "upgrade": "yarn upgrade-interactive --latest",
     "check": "turbo run check",
     "check:types": "turbo run check:types",
-    "check:dead": "turbo run check:dead",
+    "check:fallow": "yarn dlx fallow",
+    "test:unit": "turbo run test:unit",
     "test:ui": "turbo run test:ui",
-    "test:mock": "turbo run test:mock",
-    "test:coverage": "turbo run test:coverage"
+    "test:ui:headless": "turbo run test:ui:headless"
   },
   "devEngines": {
     "packageManager": {
@@ -22,7 +23,9 @@
     }
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.5",
+    "@biomejs/biome": "^2.6.10",
+    "fallow": "^3.57.0",
+    "npm-check-updates": "^23.1.1",
     "turbo": "^2.11.10"
   },
   "workspaces": [

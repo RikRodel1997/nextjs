@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { BulletList } from "./BulletList";
 import { Timeline, TimelineItem } from "./Timeline";
 
-export type Experience = {
+type Experience = {
   jobTitle: string;
   company: string;
   summary: string;

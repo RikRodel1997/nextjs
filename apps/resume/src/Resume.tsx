@@ -40,6 +40,7 @@ export default function Resume() {
   return (
     <div
       className="resume-page relative flex flex-row bg-[linear-gradient(to_right,#C5BBA8_35%,#FFFFFF_35%)] text-xs/4.5 font-[Helvetica,Arial,sans-serif]"
+      data-testid="resume-page"
       style={{ minHeight: `${pageCount * PAGE_HEIGHT_MM}mm` }}
     >
       {Array.from({ length: pageCount - 1 }, (_, i) => (

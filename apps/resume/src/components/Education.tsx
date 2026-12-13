@@ -10,7 +10,7 @@ type Education = {
   endDate?: string;
 };
 
-export type EducationTranslation = {
+type EducationTranslation = {
   label: string;
   labelCurrent: string;
   education: Education[];

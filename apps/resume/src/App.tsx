@@ -6,6 +6,9 @@ import "./resume.css";
 import "@repo/ui/globals.css";
 import { Button } from "@repo/ui/components/button";
 import { LanguageSelector } from "./components/LanguageSelector";
+import { EditModeControls } from "./edit-mode/EditModeControls";
+import { EDIT_PANEL_WIDTH, EditPanel } from "./edit-mode/EditPanel";
+import { useEditMode } from "./edit-mode/useEditMode";
 import Resume from "./Resume";
 
 export const App = () => {
@@ -13,6 +16,8 @@ export const App = () => {
   const [lang, setLang] = useState(i18n.language);
   const contentRef = useRef<HTMLDivElement>(null);
   const reactToPrintFn = useReactToPrint({ contentRef });
+  const editMode = useEditMode();
+  const { editing, selected } = editMode;
 
   const handleLanguageChange = (e: string) => {
     setLang(e);
@@ -33,12 +38,21 @@ export const App = () => {
         <Button onClick={reactToPrintFn} data-testid="print-button">
           Print
         </Button>
+        {editMode.available && <EditModeControls editMode={editMode} />}
       </div>
-      <div className="preview-sheet">
-        <div ref={contentRef}>
+      <div
+        className="preview-sheet"
+        style={{ paddingRight: selected ? EDIT_PANEL_WIDTH : undefined }}
+      >
+        <div
+          ref={contentRef}
+          className={editing ? "editing" : undefined}
+          onClickCapture={editMode.onClickCapture}
+        >
           <Resume />
         </div>
       </div>
+      <EditPanel editMode={editMode} shownLanguage={lang} />
     </div>
   );
 };

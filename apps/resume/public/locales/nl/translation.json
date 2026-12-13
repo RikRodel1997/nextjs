@@ -80,7 +80,7 @@
         "jobTitle": "Software Developer",
         "company": "Brink's Solutions Netherlands B.V.",
         "location": "Utrecht, Nederland",
-        "summary": "Ontwikkel en onderhoud het centrale softwareplatform achter onze klantgerichte applicaties, bestaande uit een webportaal, serverless integratieservices en publieke en private REST API's.",
+        "summary": "Ontwikkel en onderhoud het centrale softwareplatform achter onze klantgerichte applicaties, bestaande uit een webportaal, serverless integratieservices en publieke/private REST API's.",
         "achievements": [
           "Ontwierp en testte REST API's die centrale databaseservices beschikbaar maken voor externe partners via publieke endpoints en voor interne workflows via private endpoints.",
           "Bouwde een event-driven serverless integratiepipeline die ordergegevens uit het klantenportaal naar externe partners stuurt, zowel volgens planning als op aanvraag.",

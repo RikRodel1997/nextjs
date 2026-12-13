@@ -1,5 +1,10 @@
 # CLAUDE.md
 
+## Conventions
+
+- **One commit per feature branch.** Fold every later change into the branch's single commit (`git commit --amend`, or squash), then `git push --force-with-lease`. Throwaway prototype branches follow the same rule.
+- **Minimal comments.** Let names and structure carry the meaning; comment only a reason the code can't show, such as a framework constraint, in one line.
+
 ## Agent skills
 
 ### Issue tracker

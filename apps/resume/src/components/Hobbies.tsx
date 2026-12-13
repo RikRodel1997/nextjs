@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { translationKey } from "@/edit-mode/translationKey";
 
 type HobbiesTranslation = {
   label: string;
@@ -11,10 +12,12 @@ export default function Hobbies() {
 
   return (
     <>
-      <h3 className="font-bold mt-2">{label}</h3>
+      <h3 className="font-bold mt-2" {...translationKey("hobbies.label")}>
+        {label}
+      </h3>
       <hr />
       <div className="py-1 pl-2 pr-3 rounded-sm bg-[#EDE9E2] mt-1">
-        <span>{hobbies}</span>
+        <span {...translationKey("hobbies.hobbies")}>{hobbies}</span>
       </div>
     </>
   );

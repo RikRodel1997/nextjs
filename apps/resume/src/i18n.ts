@@ -10,6 +10,10 @@ i18n
     interpolation: {
       escapeValue: false,
     },
+    react: {
+      // Edit mode replaces whole bundles; re-render when it does.
+      bindI18nStore: "added",
+    },
     backend: {
       loadPath: "/locales/{{lng}}/{{ns}}.json",
     },

@@ -23,10 +23,13 @@
   }
 
   .preview {
+    --preview-toolbar-height: 48px;
     min-height: 100vh;
   }
 
   .preview-toolbar {
+    box-sizing: border-box;
+    height: var(--preview-toolbar-height);
     position: sticky;
     top: 0;
     z-index: 10;
@@ -49,6 +52,16 @@
   .resume-page {
     flex-shrink: 0;
     box-shadow: 0 2px 12px rgb(0 0 0 / 0.5);
+  }
+
+  .editing [data-translation-key] {
+    cursor: text;
+  }
+
+  .editing [data-translation-key]:hover {
+    outline: 2px dashed #3b82f6;
+    outline-offset: 1px;
+    border-radius: 2px;
   }
 
   .page-break {

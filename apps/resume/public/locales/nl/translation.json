@@ -75,10 +75,11 @@
   "experiences": {
     "label": "Werkervaringen",
     "labelCurrent": "Huidig",
-    "experiences": [
+    "positions": [
       {
         "jobTitle": "Software Developer",
         "company": "Brink's Solutions Netherlands B.V.",
+        "location": "Utrecht, Nederland",
         "summary": "Ontwikkel en onderhoud het centrale softwareplatform achter onze klantgerichte applicaties, bestaande uit een webportaal, serverless integratieservices en publieke en private REST API's.",
         "achievements": [
           "Ontwierp en testte REST API's die centrale databaseservices beschikbaar maken voor externe partners via publieke endpoints en voor interne workflows via private endpoints.",
@@ -91,6 +92,7 @@
       {
         "jobTitle": "Test Automation Engineer",
         "company": "Brink's Solutions Netherlands B.V.",
+        "location": "Utrecht, Nederland",
         "summary": "Als test automation engineer was ik verantwoordelijk voor het ontwikkelen en onderhouden van testautomatiseringsframeworks voor het testen van front-end- en back-endapplicaties.",
         "achievements": [
           "Ontwikkelde een testautomatiseringsframework voor het testen van een klantenportaal met Cypress en Playwright.",
@@ -102,6 +104,7 @@
       {
         "jobTitle": "Test Automation Engineer",
         "company": "Sogeti Nederland B.V.",
+        "location": "Vianen, Nederland",
         "summary": "Bij Sogeti volgde ik een traineeship op afstand, georganiseerd door de University of Ohio, waarin we verschillende bedrijfsproblemen voorgelegd kregen en daar oplossingen voor moesten bedenken. Deze oplossingen moesten we verdedigen tegenover een gesimuleerde raad van bestuur. Na het traineeship werd ik aangenomen als test automation engineer en was ik verantwoordelijk voor het ontwikkelen en onderhouden van testautomatiseringsframeworks voor het testen van front-end- en back-endapplicaties. Via Sogeti kwam ik te werken bij Brink's Solutions Netherlands B.V., waar ik uiteindelijk doorgroeide naar de rol van softwareontwikkelaar en Sogeti verliet om in vaste dienst te treden bij Brink's.",
         "startDate": "November 2021",
         "endDate": "December 2024"
@@ -109,6 +112,7 @@
       {
         "jobTitle": "Afstudeerstage",
         "company": "Waterschap Scheldestromen",
+        "location": "Middelburg, Nederland",
         "summary": "Afstudeeronderzoek gericht op het moderniseren van het besluitvormingsproces van het bestuur door middel van centrale, datagedreven rapportages.",
         "achievements": [
           "Bracht de informatiebehoefte van het Dagelijks Bestuur in kaart om versnipperde rapportages in spreadsheets te vervangen door een centraal dashboard.",
@@ -121,6 +125,7 @@
       {
         "jobTitle": "Stage",
         "company": "Acknowledge B.V.",
+        "location": "Goes, Nederland",
         "summary": "Stage gericht op het volgen van consultancyprojecten rond Microsoft Dynamics AX. Analyseerde de bestaande offerteprocessen en deed voorstellen voor verbetering.",
         "achievements": [
           "Interviewde diverse stakeholders binnen de organisatie om een breed beeld te krijgen van de verschillende offerteprocessen.",

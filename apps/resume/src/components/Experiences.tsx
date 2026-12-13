@@ -2,9 +2,10 @@ import { useTranslation } from "react-i18next";
 import { BulletList } from "./BulletList";
 import { Timeline, TimelineItem } from "./Timeline";
 
-type Experience = {
+type Position = {
   jobTitle: string;
   company: string;
+  location: string;
   summary: string;
   achievements?: string[];
   startDate: string;
@@ -14,42 +15,42 @@ type Experience = {
 type ExperiencesTranslation = {
   label: string;
   labelCurrent: string;
-  experiences: Experience[];
+  positions: Position[];
 };
 
 type CompanyGroup = {
   company: string;
-  roles: Experience[];
+  positions: Position[];
 };
 
-const groupByCompany = (experiences: Experience[]): CompanyGroup[] => {
+const groupByCompany = (positions: Position[]): CompanyGroup[] => {
   const groups: CompanyGroup[] = [];
 
-  for (const experience of experiences) {
+  for (const position of positions) {
     const last = groups[groups.length - 1];
 
-    if (last && last.company === experience.company) {
-      last.roles.push(experience);
+    if (last && last.company === position.company) {
+      last.positions.push(position);
     } else {
-      groups.push({ company: experience.company, roles: [experience] });
+      groups.push({ company: position.company, positions: [position] });
     }
   }
 
   return groups;
 };
 
-function Role({
-  experience: { jobTitle, summary, achievements, startDate, endDate },
+function PositionItem({
+  position: { jobTitle, location, summary, achievements, startDate, endDate },
   labelCurrent,
 }: {
-  experience: Experience;
+  position: Position;
   labelCurrent: string;
 }) {
   return (
     <div>
       <p className="font-bold">{jobTitle}</p>
       <p className="text-[9px] text-[#666]">
-        {startDate} – {endDate ?? labelCurrent}
+        {startDate} – {endDate ?? labelCurrent} · {location}
       </p>
       <p>{summary}</p>
       {achievements?.length ? (
@@ -65,7 +66,7 @@ function Role({
 
 export default function Experiences() {
   const { t } = useTranslation();
-  const { label, labelCurrent, experiences } = t("experiences", {
+  const { label, labelCurrent, positions } = t("experiences", {
     returnObjects: true,
   }) as ExperiencesTranslation;
 
@@ -74,19 +75,19 @@ export default function Experiences() {
       <p className="text-base font-bold mt-2">{label}</p>
       <hr />
       <Timeline>
-        {groupByCompany(experiences).map(({ company, roles }) => (
-          <TimelineItem key={`${company}-${roles[0].startDate}`} variant="major">
+        {groupByCompany(positions).map(({ company, positions }) => (
+          <TimelineItem key={`${company}-${positions[0].startDate}`} variant="major">
             <p className="italic">{company}</p>
-            {roles.length === 1 ? (
-              <Role experience={roles[0]} labelCurrent={labelCurrent} />
+            {positions.length === 1 ? (
+              <PositionItem position={positions[0]} labelCurrent={labelCurrent} />
             ) : (
               <Timeline>
-                {roles.map((role) => (
+                {positions.map((position) => (
                   <TimelineItem
-                    key={`${role.jobTitle}-${role.company}-${role.startDate}`}
+                    key={`${position.jobTitle}-${position.company}-${position.startDate}`}
                     variant="minor"
                   >
-                    <Role experience={role} labelCurrent={labelCurrent} />
+                    <PositionItem position={position} labelCurrent={labelCurrent} />
                   </TimelineItem>
                 ))}
               </Timeline>

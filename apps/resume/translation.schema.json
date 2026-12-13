@@ -181,7 +181,7 @@
       "required": [
         "label",
         "labelCurrent",
-        "experiences"
+        "positions"
       ],
       "properties": {
         "label": {
@@ -192,14 +192,15 @@
           "type": "string",
           "description": "Label how to display your current occupation's end date in the UI"
         },
-        "experiences": {
+        "positions": {
           "type": "array",
-          "description": "The work experiences that you've had",
+          "description": "The positions that you've held",
           "items": {
             "type": "object",
             "required": [
               "jobTitle",
               "company",
+              "location",
               "summary",
               "startDate"
             ],
@@ -211,6 +212,11 @@
               "company": {
                 "type": "string",
                 "description": "The name of the company where the position was held"
+              },
+              "location": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Work location of the position, free text (e.g., 'Utrecht, Netherlands' or 'Remote')"
               },
               "summary": {
                 "type": "string",

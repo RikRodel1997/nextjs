@@ -2744,6 +2744,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"lucide@npm:^1.91.0":
+  version: 1.91.0
+  resolution: "lucide@npm:1.91.0"
+  checksum: 10c0/29f49894a1de85874f8f77e0bc4491660a4e379776a342174bafbc521e29af93e6208ffc0f50e9361a98566eb088203e552defb89fe0431a58b73b9885191840
+  languageName: node
+  linkType: hard
+
 "magic-string@npm:^0.30.21":
   version: 0.30.21
   resolution: "magic-string@npm:0.30.21"
@@ -3347,6 +3354,7 @@ __metadata:
     globals: "npm:^17.4.0"
     i18next: "npm:^26.0.8"
     i18next-http-backend: "npm:^3.0.6"
+    lucide: "npm:^1.91.0"
     next: "npm:^16.4.6"
     postcss: "npm:^8.5.33"
     react: "npm:^19.2.4"

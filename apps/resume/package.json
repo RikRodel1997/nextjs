@@ -16,6 +16,7 @@
     "@repo/ui": "workspace:*",
     "i18next": "^26.0.8",
     "i18next-http-backend": "^3.0.6",
+    "lucide": "^1.91.0",
     "next": "^16.4.6",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",

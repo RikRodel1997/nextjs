@@ -1,6 +1,6 @@
+import { LinkIcon, MailIcon, MapPinIcon, PhoneIcon } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import type { ContactTranslation } from "@/types";
-import { Email, Link as LinkIcon, Location, Phone } from "../icons/index";
 
 export default function Contact() {
   const { t } = useTranslation();
@@ -10,15 +10,15 @@ export default function Contact() {
   return (
     <>
       <div className="flex flex-row">
-        <Phone className="mr-2 w-4 h-4" />
+        <PhoneIcon className="mr-2 w-4 h-4" />
         <span>{phone}</span>
       </div>
       <div className="flex flex-row">
-        <Location className="mr-2 w-4 h-4" />
+        <MapPinIcon className="mr-2 w-4 h-4" />
         <span>{location}</span>
       </div>
       <div className="flex flex-row">
-        <Email className="mr-2 w-4 h-4" />
+        <MailIcon className="mr-2 w-4 h-4" />
         <span>{email}</span>
       </div>
       {links.map(({ url, label }) => (

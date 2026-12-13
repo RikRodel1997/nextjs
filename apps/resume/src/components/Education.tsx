@@ -29,9 +29,10 @@ export default function Education() {
       <Timeline>
         {education.map(({ name, type, institution, summary, startDate, endDate }) => (
           <TimelineItem key={`${institution}-${name}-${startDate}`} variant="major">
-            <p className="italic">{type}</p>
-            <p className="italic">{name}</p>
-            <p className="text-sm text-gray-600">{institution}</p>
+            <p className="italic">{institution}</p>
+            <p className="font-bold">
+              {name} - {type}
+            </p>
             <p className="text-[9px] text-[#666]">
               {startDate} – {endDate ?? labelCurrent}
             </p>

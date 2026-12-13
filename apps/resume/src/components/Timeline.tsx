@@ -13,9 +13,14 @@ type TimelineItemProps = {
   children: ReactNode;
 };
 
-const dotClasses = {
+const dotVariants = {
   major: "top-[3.5px] -left-[4.5px] size-2 bg-[#8a7d63]",
   minor: "top-[4.5px] -left-[3.5px] size-1.5 border border-[#8a7d63] bg-white",
+} as const;
+
+const spacingVariants = {
+  major: "pb-5",
+  minor: "pb-3",
 } as const;
 
 /**
@@ -25,8 +30,10 @@ const dotClasses = {
  */
 export function TimelineItem({ variant = "major", children }: TimelineItemProps) {
   return (
-    <li className="relative border-l border-[#C5BBA8] pl-4 pb-2 break-inside-avoid last:border-l-transparent last:pb-0">
-      <span aria-hidden className={`absolute rounded-full ${dotClasses[variant]}`} />
+    <li
+      className={`relative border-l border-[#C5BBA8] pl-4 ${spacingVariants[variant]} break-inside-avoid last:border-l-transparent last:pb-0`}
+    >
+      <span aria-hidden className={`absolute rounded-full ${dotVariants[variant]}`} />
       {children}
     </li>
   );

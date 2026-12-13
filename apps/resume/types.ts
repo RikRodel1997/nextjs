@@ -7,6 +7,7 @@ export type ContactTranslation = {
   name: string;
   title: string;
   phone: string;
+  location: string;
   email: string;
   links: {
     url: string;

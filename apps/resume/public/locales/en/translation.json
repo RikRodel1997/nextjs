@@ -75,10 +75,11 @@
   "experiences": {
     "label": "Experiences",
     "labelCurrent": "Current",
-    "experiences": [
+    "positions": [
       {
         "jobTitle": "Software Developer",
         "company": "Brink's Solutions Netherlands B.V.",
+        "location": "Utrecht, Netherlands",
         "summary": "Develop and maintain the core software platform powering customer-facing applications, combining a web portal, serverless integration services, and public/private REST APIs.",
         "achievements": [
           "Architected and tested REST APIs exposing core database services to external partners via public endpoints and internal workflows via private endpoints.",
@@ -91,6 +92,7 @@
       {
         "jobTitle": "Test Automation Engineer",
         "company": "Brink's Solutions Netherlands B.V.",
+        "location": "Utrecht, Netherlands",
         "summary": "As test automation engineer, I was responsible for developing and maintaining test automation frameworks for testing front-end and back-end applications.",
         "achievements": [
           "Developed a test automation framework for testing a customer-facing portal using Cypress and Playwright.",
@@ -102,6 +104,7 @@
       {
         "jobTitle": "Test Automation Engineer",
         "company": "Sogeti Nederland B.V.",
+        "location": "Vianen, Netherlands",
         "summary": "At Sogeti I followed a remote traineeship organized by the University of Ohio where we were presented with different business problems and had to think about solutions for these problems. We had to defend our solutions against a simulated board of directors. After the traineeship I was hired as a test automation engineer where I was responsible for developing and maintaining test automation frameworks for testing front-end and back-end applications. Via Sogeti I got employed at Brink's Solutions Netherlands B.V. where I eventually transitioned into the software developer role and left Sogeti to become a Brink's internal employee.",
         "startDate": "November 2021",
         "endDate": "December 2024"
@@ -109,6 +112,7 @@
       {
         "jobTitle": "Graduate Internship",
         "company": "Waterschap Scheldestromen",
+        "location": "Middelburg, Netherlands",
         "summary": "Graduation thesis focused on modernizing the executive decision-making process through centralized, data-driven reporting.",
         "achievements": [
           "Mapped information requirements for the Board of Directors to replace fragmented, spreadsheet-based reporting with a centralized dashboard.",
@@ -121,6 +125,7 @@
       {
         "jobTitle": "Internship",
         "company": "Acknowledge B.V.",
+        "location": "Goes, Netherlands",
         "summary": "Internship focused on following Microsoft Dynamics AX consultancy projects. Analyzed the existing sales quotes processes and proposed improvements.",
         "achievements": [
           "Interviewed various stakeholders within the organisation to get a wide view of various sales quotes processes.",

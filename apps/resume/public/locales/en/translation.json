@@ -1,0 +1,163 @@
+{
+  "$schema": "../../../translation.schema.json",
+  "contact": {
+    "label": "Contact",
+    "name": "Rik Rödel",
+    "title": "Software Developer",
+    "location": "Roosendaal, Netherlands",
+    "email": "rikrodel1997@proton.me",
+    "phone": "+31 644218429",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/RikRodel1997"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rik-r%C3%B6del/"
+      }
+    ]
+  },
+  "summary": {
+    "label": "About Me",
+    "summary": "Energetic software developer with 3 years of experience building TypeScript AWS serverless applications. Leverages a strong testing background to build maintainable, high-quality codebases protected by comprehensive automated test coverage. Thrives in collaborative environments, translating complex business problems into scalable, long-lived technical solutions."
+  },
+  "hobbies": {
+    "label": "Hobbies",
+    "hobbies": "Programming, compilers, local AI, physical fitness, reading, video games, learning Japanese, walking outside, travelling (to Japan)"
+  },
+  "skills": {
+    "label": "Skills",
+    "skills": [
+      {
+        "name": "TypeScript",
+        "proficiency": "4 years professionally"
+      },
+      {
+        "name": "AWS (serverless)",
+        "proficiency": "3 years professionally"
+      },
+      {
+        "name": "Agentic Coding",
+        "proficiency": "< 1 year professionally"
+      },
+      {
+        "name": "Python",
+        "proficiency": "3 years hobby projects"
+      },
+      {
+        "name": "Rust",
+        "proficiency": "2 years hobby projects"
+      },
+      {
+        "name": "C#",
+        "proficiency": "< 1 year hobby projects"
+      }
+    ]
+  },
+  "languages": {
+    "label": "Languages",
+    "languages": [
+      {
+        "name": "Dutch",
+        "proficiency": "Native"
+      },
+      {
+        "name": "English",
+        "proficiency": "Professional"
+      },
+      {
+        "name": "Japanese",
+        "proficiency": "Basic"
+      }
+    ]
+  },
+  "experiences": {
+    "label": "Experiences",
+    "labelCurrent": "Current",
+    "experiences": [
+      {
+        "jobTitle": "Software Developer",
+        "company": "Brink's Solutions Netherlands B.V.",
+        "summary": "Develop and maintain the core software platform powering customer-facing applications, combining a web portal, serverless integration services, and public/private REST APIs.",
+        "achievements": [
+          "Architected and tested REST APIs exposing core database services to external partners via public endpoints and internal workflows via private endpoints.",
+          "Built an event-driven serverless integration pipeline routing customer portal order data to external partners on both scheduled and on-demand triggers.",
+          "Developed responsive UI features for the customer-facing portal using Next.js and TypeScript.",
+          "Migrated legacy JavaScript repositories into standardized TypeScript Turborepo monorepos, enforcing CI/CD quality gates with automated static analysis."
+        ],
+        "startDate": "April 2024"
+      },
+      {
+        "jobTitle": "Test Automation Engineer",
+        "company": "Brink's Solutions Netherlands B.V.",
+        "summary": "As test automation engineer, I was responsible for developing and maintaining test automation frameworks for testing front-end and back-end applications.",
+        "achievements": [
+          "Developed a test automation framework for testing a customer-facing portal using Cypress and Playwright.",
+          "Developed a test automation framework for testing REST APIs and data integrations using Vitest and AWS SDKs."
+        ],
+        "startDate": "March 2022",
+        "endDate": "April 2024"
+      },
+      {
+        "jobTitle": "Test Automation Engineer",
+        "company": "Sogeti Nederland B.V.",
+        "summary": "At Sogeti I followed a remote traineeship organized by the University of Ohio where we were presented with different business problems and had to think about solutions for these problems. We had to defend our solutions against a simulated board of directors. After the traineeship I was hired as a test automation engineer where I was responsible for developing and maintaining test automation frameworks for testing front-end and back-end applications. Via Sogeti I got employed at Brink's Solutions Netherlands B.V. where I eventually transitioned into the software developer role and left Sogeti to become a Brink's internal employee.",
+        "startDate": "November 2021",
+        "endDate": "December 2024"
+      },
+      {
+        "jobTitle": "Graduate Internship",
+        "company": "Waterschap Scheldestromen",
+        "summary": "Graduation thesis focused on modernizing the executive decision-making process through centralized, data-driven reporting.",
+        "achievements": [
+          "Mapped information requirements for the Board of Directors to replace fragmented, spreadsheet-based reporting with a centralized dashboard.",
+          "Conducted a gap analysis comparing available data sources against executive KPIs, establishing a clear roadmap of existing and missing data.",
+          "Designed a centralized dashboard prototype in Tableau to consolidate operational metrics and improve executive visibility."
+        ],
+        "startDate": "February 2021",
+        "endDate": "July 2021"
+      },
+      {
+        "jobTitle": "Internship",
+        "company": "Acknowledge B.V.",
+        "summary": "Internship focused on following Microsoft Dynamics AX consultancy projects. Analyzed the existing sales quotes processes and proposed improvements.",
+        "achievements": [
+          "Interviewed various stakeholders within the organisation to get a wide view of various sales quotes processes.",
+          "Analyzed the existing sales quotes processes, identified bottlenecks, and proposed improvements to streamline the process and reduce errors.",
+          "Designed various new sales quotes processes and validated the proposed improvements with stakeholders."
+        ],
+        "startDate": "January 2020",
+        "endDate": "June 2020"
+      }
+    ]
+  },
+  "education": {
+    "label": "Education",
+    "labelCurrent": "Current",
+    "education": [
+      {
+        "name": "HBO ICT",
+        "type": "Bachelor of Science",
+        "institution": "HZ University of Applied Sciences",
+        "startDate": "September 2017",
+        "endDate": "July 2021",
+        "summary": "Focused on software development and IT process management. Completed a two-year foundational program covering software development, data science, and IT business management through team-based projects with simulated stakeholders. Specialized in the IT business management track, analyzing business processes, identifying bottlenecks, and delivering actionable recommendations to optimize workflows.",
+        "achievements": [
+          "Specialization: Focused on IT business management, software development, and process optimization.",
+          "Core Foundation: Completed a two-year multidisciplinary program spanning software engineering, data science, and IT management, collaborating in agile teams to deliver projects for simulated stakeholders.",
+          "Process Analysis: Analyzed organizational workflows to identify operational bottlenecks and authored targeted recommendations to improve efficiency."
+        ]
+      },
+      {
+        "name": "Finance & Control",
+        "type": "Unfinished",
+        "institution": "HZ University of Applied Sciences",
+        "startDate": "September 2016",
+        "endDate": "April 2017",
+        "summary": "",
+        "achievements": []
+      }
+    ]
+  }
+}

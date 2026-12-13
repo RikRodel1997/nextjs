@@ -1,27 +1,31 @@
+import { LinkIcon, MailIcon, MapPinIcon, PhoneIcon } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import type { ResumeLink } from "@/types";
-import { Email, Link as LinkIcon, Phone } from "../icons/index.js";
+import type { ContactTranslation } from "@/types";
 
 export default function Contact() {
   const { t } = useTranslation();
-  const links = (t("personal.links", { returnObjects: true }) || []) as ResumeLink[];
+  const { phone, email, location, links } = (t("contact", { returnObjects: true }) ||
+    []) as ContactTranslation;
 
   return (
     <>
-      <h3 className="text-sm font-bold">{t("contact.title")}</h3>
-      <div>
-        <Phone className="mr-5 w-4 h-4" />
-        <span>{t("personal.phone")}</span>
+      <div className="flex flex-row">
+        <PhoneIcon className="mr-2 w-4 h-4" />
+        <span>{phone}</span>
       </div>
-      <div>
-        <Email className="mr-5 w-4 h-4" />
-        <span>{t("personal.email")}</span>
+      <div className="flex flex-row">
+        <MapPinIcon className="mr-2 w-4 h-4" />
+        <span>{location}</span>
       </div>
-      {links.map((link) => (
-        <div key={link.url}>
-          <LinkIcon className="mr-5 w-4 h-4" />
-          <a href={link.url} target="_blank" rel="noreferrer">
-            {link.label}
+      <div className="flex flex-row">
+        <MailIcon className="mr-2 w-4 h-4" />
+        <span>{email}</span>
+      </div>
+      {links.map(({ url, label }) => (
+        <div key={url} className="flex flex-row">
+          <LinkIcon className="mr-2 w-4 h-4" />
+          <a href={url} target="_blank" rel="noreferrer">
+            {label}
           </a>
         </div>
       ))}

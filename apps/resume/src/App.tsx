@@ -1,13 +1,12 @@
 import { useRef, useState } from "react";
-import { createRoot } from "react-dom/client";
 import { useTranslation } from "react-i18next";
 import { useReactToPrint } from "react-to-print";
-import "./i18n.js";
+import "./i18n";
 import "./resume.css";
 import "@repo/ui/globals.css";
 import { Button } from "@repo/ui/components/button";
-import { LanguageSelector } from "./components/LanguageSelector.js";
-import Resume from "./Resume.js";
+import { LanguageSelector } from "./components/LanguageSelector";
+import Resume from "./Resume";
 
 export const App = () => {
   const { i18n } = useTranslation();
@@ -31,7 +30,9 @@ export const App = () => {
           value={lang}
           onChange={handleLanguageChange}
         />
-        <Button onClick={reactToPrintFn}>Print</Button>
+        <Button onClick={reactToPrintFn} data-testid="print-button">
+          Print
+        </Button>
       </div>
       <div className="preview-sheet">
         <div ref={contentRef}>
@@ -41,9 +42,3 @@ export const App = () => {
     </div>
   );
 };
-
-const container = document.getElementById("root");
-if (container) {
-  const root = createRoot(container);
-  root.render(<App />);
-}

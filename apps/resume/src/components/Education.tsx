@@ -1,33 +1,45 @@
 import { useTranslation } from "react-i18next";
+import { Timeline, TimelineItem } from "./Timeline";
 
-export type EducationProps = {
-  study: string;
-  location: string;
+type Education = {
+  name: string;
+  type: string;
+  institution: string;
   summary: string;
   startDate: string;
   endDate?: string;
 };
 
-export default function Education({
-  study,
-  location,
-  summary,
-  startDate,
-  endDate,
-}: EducationProps) {
+type EducationTranslation = {
+  label: string;
+  labelCurrent: string;
+  education: Education[];
+};
+
+export default function Education() {
   const { t } = useTranslation();
+  const { label, labelCurrent, education } = t("education", {
+    returnObjects: true,
+  }) as EducationTranslation;
 
   return (
-    <div style={{ marginBottom: 10 }}>
-      <div style={{ display: "flex", flexDirection: "row", alignItems: "center" }}>
-        <p style={{ fontSize: 9, fontWeight: "bold", margin: 0 }}>
-          {study} | {location}
-        </p>
-      </div>
-      <p style={{ fontSize: 9, margin: 0 }}>{summary}</p>
-      <p style={{ fontSize: 9, margin: 0 }}>
-        {startDate} - {endDate ? endDate : t("education.current")}
-      </p>
-    </div>
+    <>
+      <p className="text-base font-bold mt-2">{label}</p>
+      <hr />
+      <Timeline>
+        {education.map(({ name, type, institution, summary, startDate, endDate }) => (
+          <TimelineItem key={`${institution}-${name}-${startDate}`} variant="major">
+            <p className="italic">{institution}</p>
+            <p className="font-bold">
+              {name} - {type}
+            </p>
+            <p className="text-[9px] text-[#666]">
+              {startDate} – {endDate ?? labelCurrent}
+            </p>
+            <p>{summary}</p>
+          </TimelineItem>
+        ))}
+      </Timeline>
+    </>
   );
 }

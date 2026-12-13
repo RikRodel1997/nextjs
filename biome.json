@@ -1,7 +1,13 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.6.6/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "files": {
-    "includes": ["apps/**", "packages/**", "**/*.json", "!**/node_modules", "scripts/**"]
+    "includes": [
+      "apps/**",
+      "packages/**",
+      "**/*.json",
+      "!**/node_modules",
+      "scripts/**"
+    ]
   },
   "formatter": {
     "enabled": true,

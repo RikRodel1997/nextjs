@@ -1,0 +1,163 @@
+{
+  "$schema": "../../../translation.schema.json",
+  "contact": {
+    "label": "Contact",
+    "name": "Rik Rödel",
+    "title": "Software Developer",
+    "location": "Roosendaal, Nederland",
+    "email": "rikrodel1997@proton.me",
+    "phone": "+31 644218429",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/RikRodel1997"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rik-r%C3%B6del/"
+      }
+    ]
+  },
+  "summary": {
+    "label": "Over Mij",
+    "summary": "Gedreven softwareontwikkelaar met 3 jaar ervaring in het bouwen van serverless applicaties in TypeScript op AWS. Zet een sterke achtergrond in testen in om onderhoudbare codebases van hoge kwaliteit te bouwen, beschermd door uitgebreide geautomatiseerde tests. Komt het best tot zijn recht in een team waarin wordt samengewerkt, en vertaalt complexe bedrijfsproblemen naar schaalbare technische oplossingen die lang meegaan."
+  },
+  "hobbies": {
+    "label": "Hobby's",
+    "hobbies": "Programmeren, compilers, lokale AI, fitness, lezen, videogames, Japans leren, buiten wandelen, reizen (naar Japan)"
+  },
+  "skills": {
+    "label": "Vaardigheden",
+    "skills": [
+      {
+        "name": "TypeScript",
+        "proficiency": "4 jaar professioneel"
+      },
+      {
+        "name": "AWS (serverless)",
+        "proficiency": "3 jaar professioneel"
+      },
+      {
+        "name": "Agentic Coding",
+        "proficiency": "< 1 jaar professioneel"
+      },
+      {
+        "name": "Python",
+        "proficiency": "3 jaar hobbyprojecten"
+      },
+      {
+        "name": "Rust",
+        "proficiency": "2 jaar hobbyprojecten"
+      },
+      {
+        "name": "C#",
+        "proficiency": "< 1 jaar hobbyprojecten"
+      }
+    ]
+  },
+  "languages": {
+    "label": "Talen",
+    "languages": [
+      {
+        "name": "Nederlands",
+        "proficiency": "Moedertaal"
+      },
+      {
+        "name": "Engels",
+        "proficiency": "Professioneel"
+      },
+      {
+        "name": "Japans",
+        "proficiency": "Basiskennis"
+      }
+    ]
+  },
+  "experiences": {
+    "label": "Werkervaringen",
+    "labelCurrent": "Huidig",
+    "experiences": [
+      {
+        "jobTitle": "Software Developer",
+        "company": "Brink's Solutions Netherlands B.V.",
+        "summary": "Ontwikkel en onderhoud het centrale softwareplatform achter onze klantgerichte applicaties, bestaande uit een webportaal, serverless integratieservices en publieke en private REST API's.",
+        "achievements": [
+          "Ontwierp en testte REST API's die centrale databaseservices beschikbaar maken voor externe partners via publieke endpoints en voor interne workflows via private endpoints.",
+          "Bouwde een event-driven serverless integratiepipeline die ordergegevens uit het klantenportaal naar externe partners stuurt, zowel volgens planning als op aanvraag.",
+          "Ontwikkelde responsieve UI-functionaliteit voor het klantenportaal met Next.js en TypeScript.",
+          "Migreerde verouderde JavaScript-repositories naar gestandaardiseerde TypeScript Turborepo-monorepo's, met CI/CD-kwaliteitscontroles via geautomatiseerde statische analyse."
+        ],
+        "startDate": "April 2024"
+      },
+      {
+        "jobTitle": "Test Automation Engineer",
+        "company": "Brink's Solutions Netherlands B.V.",
+        "summary": "Als test automation engineer was ik verantwoordelijk voor het ontwikkelen en onderhouden van testautomatiseringsframeworks voor het testen van front-end- en back-endapplicaties.",
+        "achievements": [
+          "Ontwikkelde een testautomatiseringsframework voor het testen van een klantenportaal met Cypress en Playwright.",
+          "Ontwikkelde een testautomatiseringsframework voor het testen van REST API's en data-integraties met Vitest en de AWS SDK's."
+        ],
+        "startDate": "Maart 2022",
+        "endDate": "April 2024"
+      },
+      {
+        "jobTitle": "Test Automation Engineer",
+        "company": "Sogeti Nederland B.V.",
+        "summary": "Bij Sogeti volgde ik een traineeship op afstand, georganiseerd door de University of Ohio, waarin we verschillende bedrijfsproblemen voorgelegd kregen en daar oplossingen voor moesten bedenken. Deze oplossingen moesten we verdedigen tegenover een gesimuleerde raad van bestuur. Na het traineeship werd ik aangenomen als test automation engineer en was ik verantwoordelijk voor het ontwikkelen en onderhouden van testautomatiseringsframeworks voor het testen van front-end- en back-endapplicaties. Via Sogeti kwam ik te werken bij Brink's Solutions Netherlands B.V., waar ik uiteindelijk doorgroeide naar de rol van softwareontwikkelaar en Sogeti verliet om in vaste dienst te treden bij Brink's.",
+        "startDate": "November 2021",
+        "endDate": "December 2024"
+      },
+      {
+        "jobTitle": "Afstudeerstage",
+        "company": "Waterschap Scheldestromen",
+        "summary": "Afstudeeronderzoek gericht op het moderniseren van het besluitvormingsproces van het bestuur door middel van centrale, datagedreven rapportages.",
+        "achievements": [
+          "Bracht de informatiebehoefte van het Dagelijks Bestuur in kaart om versnipperde rapportages in spreadsheets te vervangen door een centraal dashboard.",
+          "Voerde een gap-analyse uit waarin beschikbare databronnen werden vergeleken met de KPI's van het bestuur, wat een duidelijk overzicht opleverde van bestaande en ontbrekende data.",
+          "Ontwierp een prototype van een centraal dashboard in Tableau om operationele gegevens te bundelen en het bestuur beter inzicht te geven."
+        ],
+        "startDate": "Februari 2021",
+        "endDate": "Juli 2021"
+      },
+      {
+        "jobTitle": "Stage",
+        "company": "Acknowledge B.V.",
+        "summary": "Stage gericht op het volgen van consultancyprojecten rond Microsoft Dynamics AX. Analyseerde de bestaande offerteprocessen en deed voorstellen voor verbetering.",
+        "achievements": [
+          "Interviewde diverse stakeholders binnen de organisatie om een breed beeld te krijgen van de verschillende offerteprocessen.",
+          "Analyseerde de bestaande offerteprocessen, identificeerde knelpunten en stelde verbeteringen voor om het proces te stroomlijnen en fouten te verminderen.",
+          "Ontwierp diverse nieuwe offerteprocessen en valideerde de voorgestelde verbeteringen met stakeholders."
+        ],
+        "startDate": "Januari 2020",
+        "endDate": "Juni 2020"
+      }
+    ]
+  },
+  "education": {
+    "label": "Opleidingen",
+    "labelCurrent": "Huidig",
+    "education": [
+      {
+        "name": "HBO ICT",
+        "type": "Bachelor of Science",
+        "institution": "HZ University of Applied Sciences",
+        "startDate": "September 2017",
+        "endDate": "Juli 2021",
+        "summary": "Gericht op softwareontwikkeling en IT-procesmanagement. Rondde een tweejarig basisprogramma af op het gebied van softwareontwikkeling, data science en IT-bedrijfskunde, via projecten in teamverband met gesimuleerde stakeholders. Specialiseerde zich in de richting IT-bedrijfskunde: het analyseren van bedrijfsprocessen, het identificeren van knelpunten en het opstellen van concrete aanbevelingen om werkprocessen te optimaliseren.",
+        "achievements": [
+          "Specialisatie: Gericht op IT-bedrijfskunde, softwareontwikkeling en procesoptimalisatie.",
+          "Basisprogramma: Rondde een tweejarig multidisciplinair programma af op het gebied van software engineering, data science en IT-management, en werkte in agile teams aan projecten voor gesimuleerde stakeholders.",
+          "Procesanalyse: Analyseerde werkprocessen binnen organisaties om operationele knelpunten te identificeren en schreef gerichte aanbevelingen om de efficiëntie te verbeteren."
+        ]
+      },
+      {
+        "name": "Finance & Control",
+        "type": "Niet afgerond",
+        "institution": "HZ University of Applied Sciences",
+        "startDate": "September 2016",
+        "endDate": "April 2017",
+        "summary": "",
+        "achievements": []
+      }
+    ]
+  }
+}

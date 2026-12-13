@@ -12,12 +12,6 @@ dist
 dist-ssr
 *.local
 
-/output/**.pdf
-/resume-config.json
-/public/locales/**/*.json
-!/public/locales/**/*.example.json
-
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
@@ -28,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# ...
+.next
+next-env.d.ts
+dist
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/

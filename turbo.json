@@ -2,17 +2,45 @@
   "$schema": "./node_modules/turbo/schema.json",
   "tasks": {
     "build": {
-      "dependsOn": ["^build"],
-      "outputs": [".next/**", "!.next/cache/**", "!.next/dev/**"]
+      "dependsOn": [
+        "^build"
+      ],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**",
+        "!.next/dev/**"
+      ]
     },
     "check": {
-      "dependsOn": ["^check"]
+      "dependsOn": [
+        "^check"
+      ]
     },
     "check:fix": {
-      "dependsOn": ["^check:fix"]
+      "dependsOn": [
+        "^check:fix"
+      ]
     },
     "check:types": {
-      "dependsOn": ["^check:types"]
+      "dependsOn": [
+        "^check:types"
+      ]
+    },
+    "test:unit": {
+      "dependsOn": [
+        "^test:unit"
+      ]
+    },
+    "test:ui": {
+      "dependsOn": [
+        "^test:ui"
+      ]
+    },
+    "test:ui:headless": {
+      "dependsOn": [
+        "^test:ui:headless"
+      ],
+      "cache": false
     },
     "dev": {
       "persistent": true,

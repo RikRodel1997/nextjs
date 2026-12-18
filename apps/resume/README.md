@@ -1,37 +1,41 @@
 # resume
 
-Resume repository to build a resume in React and export to PDF.
+A bilingual (English/Dutch) resume built with React and Next.js, exported as a static site and printed to PDF from the browser.
 
-## Setup
+## Content
 
-1. Install dependencies:
+All resume text lives in the translation files, one per language:
 
-   ```bash
-   yarn
-   ```
+- `public/locales/en/translation.json`
+- `public/locales/nl/translation.json`
 
-2. Copy the config template:
-
-   ```bash
-   cp resume-config.example.json resume-config.json
-   ```
-
-3. Copy translation files:
-
-   ```bash
-   cp public/locales/en/translation.json.example public/locales/en/translation.json
-   cp public/locales/nl/translation.json.example public/locales/nl/translation.json
-   ```
-
-4. Edit `resume-config.json` with your personal details (gitignored)
-5. Edit translation files if you want to customize UI labels (gitignored)
+Both follow `translation.schema.json`, so editors that support JSON Schema validate and autocomplete them. To make the resume your own, change the text in these files, or use edit mode (see below). The profile picture is `public/images/picture.jpg`.
 
 ## Development
 
-- Start dev server: `yarn dev`
-- Lint and format: `yarn check` and `yarn check:fix` to force fixes
-- Generate a PDF: click "Print" in the app and save as PDF from the browser's print dialog
+From the repository root, run `yarn install` once, then:
 
-## Example
+```bash
+yarn workspace resume dev
+```
 
-<embed src="example.pdf" type="application/pdf" width="100%" height="600px" />
+The resume is then available at http://localhost:3000.
+
+- **Edit mode:** switch from **View** to **Edit** in the toolbar, then click any text to change it. **Save** (or Ctrl/Cmd+S) writes the changes back to the translation file. Edit mode only exists on the dev server; production builds leave it out.
+- **PDF:** click **Print** and choose "Save as PDF" in the browser's print dialog.
+
+## Scripts
+
+Run with `yarn workspace resume <script>`, or from this folder with `yarn <script>`.
+
+| Script             | What it does                                           |
+| ------------------ | ------------------------------------------------------ |
+| `dev`              | Starts the dev server on port 3000.                    |
+| `build`            | Type checks, then builds the static site into `dist/`. |
+| `check`            | Lints and checks formatting with Biome.                |
+| `check:fix`        | Same as `check`, applying fixes.                       |
+| `check:types`      | Type checks with `tsc --noEmit`.                       |
+| `test:ui`          | Opens the Playwright UI test runner.                   |
+| `test:ui:headless` | Runs the Playwright tests headless.                    |
+
+The Playwright tests start the dev server themselves. Install the browsers once with `yarn workspace resume playwright install`.

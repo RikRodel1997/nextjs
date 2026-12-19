@@ -3590,6 +3590,44 @@ __metadata:
   languageName: node
   linkType: hard
 
+"tracker-prototype@workspace:apps/tracker-prototype":
+  version: 0.0.0-use.local
+  resolution: "tracker-prototype@workspace:apps/tracker-prototype"
+  dependencies:
+    "@repo/ui": "workspace:*"
+    "@tailwindcss/postcss": "npm:^4.3.5"
+    "@types/node": "npm:^24.12.2"
+    "@types/react": "npm:^19.2.14"
+    "@types/react-dom": "npm:^19.2.3"
+    lucide-react: "npm:^1.91.0"
+    next: "npm:^16.4.6"
+    postcss: "npm:^8.5.33"
+    react: "npm:^19.2.4"
+    react-dom: "npm:^19.2.4"
+    tailwindcss: "npm:^4.3.5"
+    typescript: "npm:~6.0.2"
+  languageName: unknown
+  linkType: soft
+
+"tracker@workspace:apps/tracker":
+  version: 0.0.0-use.local
+  resolution: "tracker@workspace:apps/tracker"
+  dependencies:
+    "@repo/ui": "workspace:*"
+    "@tailwindcss/postcss": "npm:^4.3.5"
+    "@types/node": "npm:^24.12.2"
+    "@types/react": "npm:^19.2.14"
+    "@types/react-dom": "npm:^19.2.3"
+    lucide-react: "npm:^1.91.0"
+    next: "npm:^16.4.6"
+    postcss: "npm:^8.5.33"
+    react: "npm:^19.2.4"
+    react-dom: "npm:^19.2.4"
+    tailwindcss: "npm:^4.3.5"
+    typescript: "npm:~6.0.2"
+  languageName: unknown
+  linkType: soft
+
 "ts-morph@npm:^28.0.0":
   version: 28.0.0
   resolution: "ts-morph@npm:28.0.0"

@@ -1,0 +1,38 @@
+import { defineConfig, devices } from "@playwright/test";
+
+type PlaywrightConfigOptions = {
+  port: number;
+  command: string;
+  env?: Record<string, string>;
+};
+
+export function definePlaywrightConfig({ port, command, env }: PlaywrightConfigOptions) {
+  const baseURL = `http://localhost:${port}`;
+
+  return defineConfig({
+    testDir: "./tests",
+    fullyParallel: true,
+    forbidOnly: !!process.env.CI,
+    retries: process.env.CI ? 2 : 0,
+    workers: process.env.CI ? 1 : undefined,
+    reporter: "html",
+    use: {
+      baseURL,
+      trace: "on-first-retry",
+    },
+    projects: [
+      { name: "chromium", use: { ...devices["Desktop Chrome"] } },
+      { name: "firefox", use: { ...devices["Desktop Firefox"] } },
+      { name: "webkit", use: { ...devices["Desktop Safari"] } },
+      { name: "Mobile Chrome", use: { ...devices["Pixel 5"] } },
+      { name: "Mobile Safari", use: { ...devices["iPhone 12"] } },
+    ],
+    webServer: {
+      command,
+      url: baseURL,
+      env,
+      reuseExistingServer: !process.env.CI,
+      timeout: 120_000,
+    },
+  });
+}

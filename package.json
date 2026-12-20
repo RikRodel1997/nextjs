@@ -5,9 +5,12 @@
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
+    "db:generate": "turbo run db:generate",
+    "db:backup": "turbo run db:backup",
+    "db:migrate": "yarn workspace job-applications db:migrate",
     "lint": "biome lint --write",
     "format": "biome format --write",
-    "update": "ncu -u -i --deep",
+    "update": "ncu -u -i --deep --reject prisma,@prisma/client,@prisma/adapter-better-sqlite3",
     "upgrade": "yarn upgrade-interactive --latest",
     "check": "turbo run check",
     "check:types": "turbo run check:types",
@@ -35,5 +38,10 @@
   "packageManager": "yarn@4.18.1",
   "resolutions": {
     "lucide-react": "1.71.0"
+  },
+  "dependenciesMeta": {
+    "better-sqlite3": {
+      "built": true
+    }
   }
 }

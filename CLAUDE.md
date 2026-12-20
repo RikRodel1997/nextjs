@@ -3,6 +3,7 @@
 ## Conventions
 
 - **One commit per feature branch.** Fold every later change into the branch's single commit (`git commit --amend`, or squash), then `git push --force-with-lease`. Throwaway prototype branches follow the same rule.
+- **`@repo/ui` first.** `packages/ui` holds the UI building blocks for every app. Build any generic component (input, dialog, badge, table) there and import it; `apps/*` keep only app-specific composition.
 - **Minimal comments.** Let names and structure carry the meaning; comment only a reason the code can't show, such as a framework constraint, in one line.
 
 ## Agent skills

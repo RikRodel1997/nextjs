@@ -35,3 +35,25 @@ _Avoid_: Path, i18n key
 **Edit mode**:
 A dev-only mode of the resume page in which clicking text opens its **Translation keys** in every language, and saving writes the **Translation files** back to disk. Its opposite is view mode, the resume as it prints.
 _Avoid_: Admin, editor, CMS
+
+### Job applications
+
+**Application**:
+One vacancy at one company that the resume author is pursuing or considering, tracked as it moves through stages over time. Applying twice to the same company for different vacancies is two Applications; a vacancy a recruiter brought, or one only saved for later, is still an Application.
+_Avoid_: Job, lead, opportunity
+
+**Channel**:
+How an **Application** came about or was sent: the company's own website, a job board, a recruiter, a referral, or an open application.
+_Avoid_: Source, method, via
+
+**Attachment**:
+A PDF kept with an **Application**, such as the vacancy text, the cover letter or the resume that was sent, known by its file name. An Application can have any number of Attachments.
+_Avoid_: File, document, upload
+
+**Stage**:
+Where an **Application** currently stands: saved, applied, interviewing, offer, accepted, rejected or withdrawn. Rejected means the company said no; withdrawn means the resume author said no, including declining an offer.
+_Avoid_: Status, state, phase
+
+**Stage change**:
+One dated move of an **Application** into a **Stage**, from any Stage to any other. An Application's history is its list of Stage changes, beginning with the one that puts it in its first Stage; its current Stage is that of its latest Stage change.
+_Avoid_: Event, activity, transition

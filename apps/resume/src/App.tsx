@@ -29,8 +29,8 @@ export const App = () => {
       <div className="preview-toolbar no-print">
         <LanguageSelector
           languages={[
-            { label: "English", value: "en" },
             { label: "Nederlands", value: "nl" },
+            { label: "English", value: "en" },
           ]}
           value={lang}
           onChange={handleLanguageChange}

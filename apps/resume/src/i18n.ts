@@ -6,7 +6,7 @@ i18n
   .use(HttpBackend)
   .use(initReactI18next)
   .init<HttpBackendOptions>({
-    fallbackLng: "en",
+    fallbackLng: "nl",
     interpolation: {
       escapeValue: false,
     },

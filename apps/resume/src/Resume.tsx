@@ -39,7 +39,7 @@ export default function Resume() {
 
   return (
     <div
-      className="resume-page relative flex flex-row bg-[linear-gradient(to_right,#C5BBA8_35%,#FFFFFF_35%)] text-xs/4.5 font-[Helvetica,Arial,sans-serif]"
+      className="resume-page relative flex flex-row bg-[linear-gradient(to_right,#C5BBA8_30%,#FFFFFF_30%)] text-xs/4.5 font-[Helvetica,Arial,sans-serif]"
       data-testid="resume-page"
       style={{ minHeight: `${pageCount * PAGE_HEIGHT_MM}mm` }}
     >
@@ -51,7 +51,7 @@ export default function Resume() {
           data-label={`Page ${i + 2}`}
         />
       ))}
-      <div ref={sidebarRef} className="flex flex-col px-4 p-4 w-[35%] shrink-0 gap-2">
+      <div ref={sidebarRef} className="flex flex-col px-4 p-4 w-[30%] shrink-0 gap-2">
         <Image
           src="/images/picture.jpg"
           alt="Resume picture"
@@ -66,7 +66,7 @@ export default function Resume() {
         <Hobbies />
       </div>
 
-      <div ref={mainRef} className="flex flex-col p-4 w-[65%] shrink-0">
+      <div ref={mainRef} className="flex flex-col p-4 w-[70%] shrink-0">
         <Header />
         <Summary />
         <Experiences />

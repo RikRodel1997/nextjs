@@ -19,21 +19,13 @@ export default function Languages() {
         {label}
       </h3>
       <hr />
-      <div className="grid grid-cols-[max-content_auto] gap-y-1 mt-1">
+      <div className="flex flex-col gap-1">
         {languages.map(({ name, proficiency }, i) => (
-          <div key={name} className="contents">
-            <span
-              className="font-bold py-1 pl-2 pr-3 rounded-l-sm bg-[#EDE9E2] whitespace-nowrap"
-              {...translationKey(`languages.languages.${i}.name`)}
-            >
+          <div key={name} className="flex flex-col p-1 rounded-sm bg-[#EDE9E2]">
+            <span className="font-bold" {...translationKey(`languages.languages.${i}.name`)}>
               {name}
             </span>
-            <span
-              className="py-1 pr-2 rounded-r-sm bg-[#EDE9E2]"
-              {...translationKey(`languages.languages.${i}.proficiency`)}
-            >
-              {proficiency}
-            </span>
+            <span {...translationKey(`languages.languages.${i}.proficiency`)}>{proficiency}</span>
           </div>
         ))}
       </div>

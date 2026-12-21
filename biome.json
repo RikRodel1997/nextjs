@@ -6,6 +6,9 @@
       "packages/**",
       "**/*.json",
       "!**/node_modules",
+      "!**/generated",
+      "!**/.next",
+      "!**/.next-test",
       "scripts/**"
     ]
   },

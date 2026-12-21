@@ -1,0 +1,63 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum Channel {
+  company_website
+  job_board
+  recruiter
+  referral
+  open_application
+}
+
+enum Stage {
+  saved
+  applied
+  interviewing
+  offer
+  accepted
+  rejected
+  withdrawn
+}
+
+model Application {
+  id            String        @id @default(cuid())
+  company       String
+  vacancyTitle  String
+  channel       Channel
+  channelDetail String?
+  link          String?
+  location      String?
+  notes         String?
+  createdAt     DateTime      @default(now())
+  stageChanges  StageChange[]
+  attachments   Attachment[]
+}
+
+model StageChange {
+  id            String      @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  stage         Stage
+  date          String
+  note          String?
+  loggedAt      DateTime    @default(now())
+
+  @@index([applicationId])
+}
+
+model Attachment {
+  id            String      @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  fileName      String
+  content       Bytes
+  addedAt       DateTime    @default(now())
+
+  @@index([applicationId])
+}

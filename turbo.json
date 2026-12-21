@@ -3,7 +3,8 @@
   "tasks": {
     "build": {
       "dependsOn": [
-        "^build"
+        "^build",
+        "db:generate"
       ],
       "outputs": [
         ".next/**",
@@ -23,28 +24,45 @@
     },
     "check:types": {
       "dependsOn": [
-        "^check:types"
+        "^check:types",
+        "db:generate"
       ]
     },
     "test:unit": {
       "dependsOn": [
-        "^test:unit"
+        "^test:unit",
+        "db:generate"
       ]
     },
     "test:ui": {
       "dependsOn": [
-        "^test:ui"
+        "^test:ui",
+        "db:generate"
       ]
     },
     "test:ui:headless": {
       "dependsOn": [
-        "^test:ui:headless"
+        "^test:ui:headless",
+        "db:generate"
       ],
       "cache": false
     },
     "dev": {
       "persistent": true,
+      "cache": false,
+      "dependsOn": [
+        "db:generate"
+      ]
+    },
+    "db:generate": {
       "cache": false
+    },
+    "db:backup": {
+      "cache": false,
+      "passThroughEnv": [
+        "DATABASE_URL",
+        "BACKUP_DIR"
+      ]
     }
   }
 }

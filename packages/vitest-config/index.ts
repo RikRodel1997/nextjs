@@ -1,0 +1,13 @@
+import path from "node:path";
+import { defineConfig } from "vitest/config";
+
+export const vitestConfig = defineConfig({
+  resolve: {
+    alias: { "@/": `${path.resolve(process.cwd(), "src")}/` },
+  },
+  test: {
+    environment: "node",
+    include: ["**/__tests__/**/*.test.ts"],
+    exclude: ["**/node_modules/**", "**/.next/**", "**/.next-test/**"],
+  },
+});
